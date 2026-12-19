@@ -30,6 +30,6 @@ public class Task4 {
         }
 
         System.out.println(G(n, p, q));
-        System.out.println("Calls: " + calls);
+        System.out.println(calls);
     }
 }

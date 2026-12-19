@@ -45,7 +45,9 @@ public class Task3 {
 
         a = ((a % m) + m) % m;
 
-        pow1(a, n, m);
+        System.out.println(pow1(a, n, m));
+        System.out.println(calls1);
         System.out.println(pow2(a, n, m));
+        System.out.println(calls2);
     }
 }

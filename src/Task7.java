@@ -29,6 +29,6 @@ public class Task7 {
 
         gen(n, "");
 
-        System.out.println("Calls: " + calls);
+        System.out.println(calls);
     }
 }
